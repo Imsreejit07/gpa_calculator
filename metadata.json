@@ -1,0 +1,6 @@
+{
+  "name": "IIIT-NR B.Tech ECE Academic Analytics",
+  "description": "Privacy-first local SGPA, CGPA, statistical distribution, and scenario analytics engine for the IIIT Naya Raipur B.Tech ECE curriculum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
