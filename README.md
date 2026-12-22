@@ -1,3 +1,5 @@
+Test it here, https://gpacalculator-sigma-five.vercel.app/
+
 # IIIT-NR B.Tech ECE Academic Analytics
 
 Privacy-first local SGPA, CGPA, statistical distribution, and scenario analytics web application tailored to the Dr. Shyama Prasad Mukherjee International Institute of Information Technology, Naya Raipur (IIIT-NR) B.Tech ECE curriculum (effective July 2025).
